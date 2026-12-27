@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "prebuild": "prettier --check . && eslint .",
-    "build": "pnpx @inlang/paraglide-js compile --project ./project.inlang --outdir ./src/paraglide && tsc",
+    "build": "paraglide-js compile --project ./project.inlang --outdir ./src/paraglide && tsc",
     "watch": "tsc -w",
     "test": "vitest run src",
     "clean": "rm -rf dist",
