@@ -10,16 +10,12 @@ utilities and components to speed up development by reducing boilerplate code an
 ## Structure
 
  - `.github/workflows` - Reusable CI/CD workflows
- - `adyen` - Custom Adyen client library
- - `aws` - AWS SDK wrappers and utility functions
- - `commons` - Common utilities for TypeScript/JavaScript
- - `gohighlevel` - Custom GoHighLevel client library
  - `logging` - Logging utilities
  - `lucia-adapter-dynamodb` - DynamoDB adapter for Lucia authentication library
- - `middesk` - Custom Middesk client library
- - `qwik-icons` - Reusable Qwik Icons as Components
- - `qwik-ui` - Reusable Qwik UI Components
- - `usps` - Custom USPS client library
+
+The `@nr1e/adyen`, `@nr1e/aws`, `@nr1e/commons`, `@nr1e/gohighlevel`, `@nr1e/middesk`, `@nr1e/qwik-icons`,
+`@nr1e/qwik-ui` and `@nr1e/usps` packages are no longer developed in this repository. They are still published to
+[npm](https://www.npmjs.com/org/nr1e).
 
 ## Contributors
 

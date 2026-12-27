@@ -8,19 +8,6 @@
       <excludeFolder url="file://$MODULE_DIR$/lucia-adapter-dynamodb/dist" />
       <excludeFolder url="file://$MODULE_DIR$/lucia-adapter-dynamodb/node_modules" />
       <excludeFolder url="file://$MODULE_DIR$/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-icons/lib" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-icons/lib-types" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-icons/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/commons/dist" />
-      <excludeFolder url="file://$MODULE_DIR$/commons/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/aws/dist" />
-      <excludeFolder url="file://$MODULE_DIR$/aws/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-ui/lib" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-ui/lib-types" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-ui/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/gohighlevel/highlevel-api-docs" />
-      <excludeFolder url="file://$MODULE_DIR$/gohighlevel/node_modules" />
-      <excludeFolder url="file://$MODULE_DIR$/qwik-ui/project.inlang/cache" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
