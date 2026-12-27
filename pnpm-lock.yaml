@@ -51,9 +51,6 @@ catalogs:
     '@builder.io/qwik':
       specifier: 1.20.0
       version: 1.20.0
-    '@builder.io/qwik-city':
-      specifier: 1.19.2
-      version: 1.19.2
     '@eslint/js':
       specifier: ^9.39.4
       version: 9.39.4
@@ -123,9 +120,6 @@ catalogs:
     tailwindcss:
       specifier: ^4.2.4
       version: 4.2.4
-    tailwindcss-animated:
-      specifier: 2.0.0
-      version: 2.0.0
     testcontainers:
       specifier: ^11.14.0
       version: 11.14.0
@@ -423,7 +417,7 @@ importers:
         version: 8.59.0(eslint@9.39.4(jiti@2.6.1))(typescript@5.9.3)
       undici:
         specifier: '>=7.18.2'
-        version: 7.19.1
+        version: 7.30.1
       vite:
         specifier: 'catalog:'
         version: 7.3.7(@types/node@24.10.13)(jiti@2.6.1)(lightningcss@1.32.0)(yaml@2.8.2)
@@ -496,7 +490,7 @@ importers:
         version: 8.59.0(eslint@9.39.4(jiti@2.6.1))(typescript@5.9.3)
       undici:
         specifier: '>=7.18.2'
-        version: 7.19.1
+        version: 7.30.1
       vite:
         specifier: 'catalog:'
         version: 7.3.7(@types/node@24.10.13)(jiti@2.6.1)(lightningcss@1.32.0)(yaml@2.8.2)
@@ -2131,10 +2125,16 @@ packages:
   '@smithy/smithy-client@4.10.2':
     resolution: {integrity: sha512-D5z79xQWpgrGpAHb054Fn2CCTQZpog7JELbVQ6XAvXs5MNKWf28U9gzSBlJkOyMl9LA1TZEjRtwvGXfP0Sl90g==}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with
+        this version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   '@smithy/smithy-client@4.11.3':
     resolution: {integrity: sha512-Q7kY5sDau8OoE6Y9zJoRGgje8P4/UY0WzH8R2ok0PDh+iJ+ZnEKowhjEqYafVcubkbYxQVaqwm3iufktzhprGg==}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with
+        this version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   '@smithy/types@4.11.0':
     resolution: {integrity: sha512-mlrmL0DRDVe3mNrjTcVcZEgkFmufITfUAPBEA+AHYiIeYyJebso/He1qLbP3PssRe22KUzLRpQSdBPbXdgZ2VA==}
@@ -5396,6 +5396,10 @@ packages:
 
   undici@7.19.1:
     resolution: {integrity: sha512-Gpq0iNm5M6cQWlyHQv9MV+uOj1jWk7LpkoE5vSp/7zjb4zMdAcUD+VL5y0nH4p9EbUklq00eVIIX/XcDHzu5xg==}
+    engines: {node: '>=20.18.1'}
+
+  undici@7.30.1:
+    resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
 
   unicorn-magic@0.3.0:
@@ -12101,6 +12105,8 @@ snapshots:
   undici-types@7.16.0: {}
 
   undici@7.19.1: {}
+
+  undici@7.30.1: {}
 
   unicorn-magic@0.3.0: {}
 
