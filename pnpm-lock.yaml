@@ -51,6 +51,9 @@ catalogs:
     '@builder.io/qwik':
       specifier: 1.20.0
       version: 1.20.0
+    '@builder.io/qwik-city':
+      specifier: 1.19.2
+      version: 1.19.2
     '@eslint/js':
       specifier: ^9.39.4
       version: 9.39.4
@@ -97,8 +100,8 @@ catalogs:
       specifier: ^3.2.2
       version: 3.2.2
     nanoid:
-      specifier: ^5.1.7
-      version: 5.1.7
+      specifier: ^5.1.16
+      version: 5.1.16
     np:
       specifier: ^11.1.0
       version: 11.1.0
@@ -120,6 +123,9 @@ catalogs:
     tailwindcss:
       specifier: ^4.2.4
       version: 4.2.4
+    tailwindcss-animated:
+      specifier: 2.0.0
+      version: 2.0.0
     testcontainers:
       specifier: ^11.14.0
       version: 11.14.0
@@ -243,7 +249,7 @@ importers:
         version: 3.0.0
       nanoid:
         specifier: 'catalog:'
-        version: 5.1.7
+        version: 5.1.16
       uuid:
         specifier: 'catalog:'
         version: 13.0.0
@@ -4434,8 +4440,8 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  nanoid@5.1.7:
-    resolution: {integrity: sha512-ua3NDgISf6jdwezAheMOk4mbE1LXjm1DfMUDMuJf4AqxLFK3ccGpgWizwa5YV7Yz9EpXwEaWoRXSb/BnV0t5dQ==}
+  nanoid@5.1.16:
+    resolution: {integrity: sha512-kVrnsrJqMR8+oLJnGEmSWw9BivK5mt7H3FZatVRjrc5wGqFYuBxX1yG7+A7Gi5AefkX6t/oCkizcQgpu0cY1dQ==}
     engines: {node: ^18 || >=20}
     hasBin: true
 
@@ -5460,14 +5466,6 @@ packages:
   uuid@13.0.0:
     resolution: {integrity: sha512-XQegIaBTVUjSHliKqcnFqYypAd4S+WCYt5NIeRs6w/UAry7z8Y9j5ZwRRL4kzq9U3sD6v+85er9FvkEaBpji2w==}
     hasBin: true
-
-  valibot@1.3.0:
-    resolution: {integrity: sha512-SItIaOFnWYho/AcRU5gOtyfkTsuDTC3tRv+jy4/py8xERPnvHdM+ybD1iIqWTATVWG1nZetOfwZKq5upBjSqzw==}
-    peerDependencies:
-      typescript: '>=5'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   valibot@1.3.1:
     resolution: {integrity: sha512-sfdRir/QFM0JaF22hqTroPc5xy4DimuGQVKFrzF1YfGwaS1nJot3Y8VqMdLO2Lg27fMzat2yD3pY5PbAYO39Gg==}
@@ -7054,8 +7052,8 @@ snapshots:
       '@types/mdx': 2.0.13
       source-map: 0.7.6
       svgo: 3.3.3
-      undici: 7.19.1
-      valibot: 1.3.0(typescript@5.9.3)
+      undici: 7.30.1
+      valibot: 1.3.1(typescript@5.9.3)
       vfile: 6.0.3
       vite: 7.3.8(@types/node@24.10.13)(jiti@2.6.1)(lightningcss@1.32.0)(yaml@2.8.2)
       vite-imagetools: 9.0.2(rollup@4.59.0)
@@ -10976,7 +10974,7 @@ snapshots:
 
   nanoid@3.3.11: {}
 
-  nanoid@5.1.7: {}
+  nanoid@5.1.16: {}
 
   natural-compare@1.4.0: {}
 
@@ -12184,10 +12182,6 @@ snapshots:
   uuid@10.0.0: {}
 
   uuid@13.0.0: {}
-
-  valibot@1.3.0(typescript@5.9.3):
-    optionalDependencies:
-      typescript: 5.9.3
 
   valibot@1.3.1(typescript@5.9.3):
     optionalDependencies:
