@@ -1,5 +1,4 @@
 packages:
-  - 'logging'
   - 'lucia-adapter-dynamodb'
   - '!**/dist/**'
 catalog:
@@ -10,10 +9,7 @@ catalog:
   "@types/node": "^24.10.13"
   "eslint": "9.39.4"
   "lucia": "^3.2.2"
-  "pino": "^10.3.1"
-  "pino-abstract-transport": "^3.0.0"
   "prettier": "3.8.3"
-  "sonic-boom": "^4.2.1"
   "testcontainers": "^11.14.0"
   "typescript": "5.9.3"
   "typescript-eslint": "8.59.0"

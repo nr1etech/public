@@ -10,11 +10,10 @@ utilities and components to speed up development by reducing boilerplate code an
 ## Structure
 
  - `.github/workflows` - Reusable CI/CD workflows
- - `logging` - Logging utilities
  - `lucia-adapter-dynamodb` - DynamoDB adapter for Lucia authentication library
 
-The `@nr1e/adyen`, `@nr1e/aws`, `@nr1e/commons`, `@nr1e/gohighlevel`, `@nr1e/middesk`, `@nr1e/qwik-icons`,
-`@nr1e/qwik-ui` and `@nr1e/usps` packages are no longer developed in this repository. They are still published to
+The `@nr1e/adyen`, `@nr1e/aws`, `@nr1e/commons`, `@nr1e/gohighlevel`, `@nr1e/logging`, `@nr1e/middesk`,
+`@nr1e/qwik-icons`, `@nr1e/qwik-ui` and `@nr1e/usps` packages are no longer developed in this repository. They are still published to
 [npm](https://www.npmjs.com/org/nr1e).
 
 ## Contributors
